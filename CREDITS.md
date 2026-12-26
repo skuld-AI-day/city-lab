@@ -9,4 +9,13 @@ Car models by vinish.dev (https://vinish.dev/free-3d-models/), licensed under CC
 
 Changes: engine bay and textures removed, parts merged, recoloured, ambient occlusion baked per vertex, new fictional number plates, taxi sign added.
 
+People: "Male Casual", "Male Suit", "Female Casual", "Female Alternative" by Quaternius (https://quaternius.com), CC0 1.0
+
+Props from Google Poly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/):
+
+- "Scooter" by Poly by Google
+- "Vending Machine" by Don Carson
+
+Changes: posed and frozen, simplified, colours moved to vertices, resized.
+
 three.js (MIT), https://threejs.org
