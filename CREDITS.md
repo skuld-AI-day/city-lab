@@ -19,3 +19,6 @@ Props from Google Poly, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
 Changes: posed and frozen, simplified, colours moved to vertices, resized.
 
 three.js (MIT), https://threejs.org
+
+
+Player car: silver roadster model made for this fan demo with image and 3D generation tools from openly licensed Wikimedia Commons reference photos. No logos. Not affiliated with or endorsed by any car maker.
