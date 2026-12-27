@@ -22,3 +22,6 @@ three.js (MIT), https://threejs.org
 
 
 Player car: silver roadster model made for this fan demo with image and 3D generation tools from openly licensed Wikimedia Commons reference photos. No logos. Not affiliated with or endorsed by any car maker.
+
+## 간판 글꼴
+구글 폰트 저장소의 한글 글꼴 23종(SIL Open Font License 1.1). 간판 그림을 그리는 데만 썼고 글꼴 파일은 배포하지 않는다. 목록과 저작권은 fonts/SOURCE.json 에 있다.
