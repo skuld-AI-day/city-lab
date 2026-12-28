@@ -28,3 +28,6 @@ Player car: silver roadster model made for this fan demo with image and 3D gener
 
 ## 전광판 광고
 그림은 Z-Image-Turbo(Apache 2.0)로 직접 만들었고 인물, 상호, 상품은 모두 지어낸 것이다. 글자는 위의 간판 글꼴로 그렸다.
+
+## 하늘 사진 (HDRI)
+Poly Haven, CC0 (https://polyhaven.com/license). 해 둘레를 누르고 위쪽 반구만 다시 묶음: Kloofendal 43d Clear (Pure Sky), Kloofendal 48d Partly Cloudy (Pure Sky), Qwantani Sunset (Pure Sky), Belfast Sunset (Pure Sky), Qwantani Dusk 2 (Pure Sky), Mud Road (Pure Sky), Overcast Soil (Pure Sky), Kloppenheim 07 (Pure Sky)
