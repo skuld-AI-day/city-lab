@@ -31,3 +31,6 @@ Player car: silver roadster model made for this fan demo with image and 3D gener
 
 ## 하늘 사진 (HDRI)
 Poly Haven, CC0 (https://polyhaven.com/license). 해 둘레를 누르고 위쪽 반구만 다시 묶음: Kloofendal 43d Clear (Pure Sky), Kloofendal 48d Partly Cloudy (Pure Sky), Qwantani Sunset (Pure Sky), Belfast Sunset (Pure Sky), Qwantani Dusk 2 (Pure Sky), Mud Road (Pure Sky), Overcast Soil (Pure Sky), Kloppenheim 07 (Pure Sky)
+
+## PC 고화질 단계 (식을 참고해 새로 씀)
+닿는 자리 그늘: XeGTAO(Intel, MIT, https://github.com/GameTechDev/XeGTAO)와 Jimenez 외 2016 의 적분식. 두 겹 그림자: Microsoft "Cascaded Shadow Maps" 글과 Fernando 2005 PCSS. 시간 누적: Karis 2014.
